@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #154628;
+  --color-primary-container: #2e5e3e;
+  --color-on-primary: #ffffff;
+  --color-secondary: #865300;
+  --color-secondary-container: #fdb250;
+  --color-on-secondary: #ffffff;
+  --color-background: #fff9ef;
+  --color-surface: #fff9ef;
+  --color-surface-container-low: #f9f3ea;
+  --color-surface-container-high: #ede7de;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1d1b16;
+  --color-outline-variant: #c1c9bf;
+  
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Lexend", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+}
+
+.hearth-card {
+  @apply bg-surface-container-lowest rounded-2xl transition-all duration-300;
+  box-shadow: 0px 12px 32px rgba(29, 27, 22, 0.06);
+}
+
+.hearth-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 16px 40px rgba(29, 27, 22, 0.08);
+}
+
+.hearth-button-primary {
+  @apply bg-primary text-on-primary px-6 py-3 rounded-lg font-semibold transition-all active:scale-95;
+}
+
+.hearth-button-secondary {
+  @apply bg-secondary-container text-on-surface px-6 py-3 rounded-lg font-semibold transition-all active:scale-95;
+}
+
+.glass-nav {
+  @apply sticky top-0 z-50 bg-white/80 backdrop-blur-md;
+}
